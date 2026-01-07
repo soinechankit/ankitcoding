@@ -1,0 +1,18 @@
+{
+  "name": "ankit",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Hi ankit\" && exit 1",
+    "dev": "node import-export/index.js",
+    "start": "dir",
+    "ankit": "git init"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
